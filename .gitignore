@@ -1,0 +1,10 @@
+.gradle/
+.idea/
+build/
+app/build/
+local.properties
+.DS_Store
+__MACOSX/
+*.iml
+
+app/src/main/java/com/example/equipmentborrowingandsoftwaremonitoringsystem/ui/superadmin/
