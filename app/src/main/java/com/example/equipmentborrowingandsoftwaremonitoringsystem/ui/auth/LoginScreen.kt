@@ -177,24 +177,8 @@ fun LoginScreen(
             Spacer(modifier = Modifier.height(12.dp))
 
             // Password Input
-            OutlinedTextField(
-                value = password,
-                onValueChange = {
-                    password = it
-                    loginError = null // Clear error when typing
-                },
-                placeholder = { Text("Password") },
-                leadingIcon = {
-                    Icon(Icons.Filled.Lock, contentDescription = "Password Icon", tint = textGray)
-                },
-                trailingIcon = {
-                    IconButton(onClick = { passwordVisible = !passwordVisible }) {
-                        Icon(
-                            imageVector = if (passwordVisible) Icons.Filled.Visibility else Icons.Filled.VisibilityOff,
-                            contentDescription = if (passwordVisible) "Hide Password" else "Show Password",
-                            tint = textGray
-                        )
-                    }
+         ,
+            
                 },
                 isError = loginError?.contains("Password", ignoreCase = true) == true,
                 visualTransformation = if (passwordVisible) VisualTransformation.None else PasswordVisualTransformation(),
