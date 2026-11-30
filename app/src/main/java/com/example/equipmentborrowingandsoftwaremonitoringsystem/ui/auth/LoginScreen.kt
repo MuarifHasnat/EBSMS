@@ -276,7 +276,8 @@ fun LoginScreen(
 
             // Google Button
             Surface(
-                
+                onClick = onGoogleClick,
+                modifier = Modifier
                     .fillMaxWidth()
                     .height(56.dp),
                 shape = RoundedCornerShape(16.dp),
