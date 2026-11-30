@@ -260,13 +260,7 @@ fun EquipmentDetailsScreen(
 
             Spacer(modifier = Modifier.height(32.dp))
 
-            Button(
-                onClick = { onBorrowClick(equipment) },
-                enabled = equipment.isBorrowable && equipment.availableQuantity > 0,
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .height(56.dp)
-                    .shadow(
+            
                         elevation = if (equipment.isBorrowable && equipment.availableQuantity > 0) {
                             8.dp
                         } else {
