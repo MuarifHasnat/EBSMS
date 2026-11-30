@@ -60,6 +60,11 @@ private object BorrowColors {
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
+fun BorrowRequestScreen(
+    equipment: Equipment,
+    onSubmitClick: (Int, String, String) -> Unit,
+    onBackClick: () -> Unit
+) {
  {
     var quantityText by remember { mutableStateOf("1") }
     var purpose by remember { mutableStateOf("") }
