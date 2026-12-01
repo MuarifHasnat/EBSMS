@@ -610,20 +610,7 @@ private fun ModernEquipmentCard(
                     )
                 }
 
-                Button(
-                    onClick = onViewDetailsClick,
-                    shape = RoundedCornerShape(14.dp),
-                    colors = ButtonDefaults.buttonColors(
-                        containerColor = EqListColors.PrimaryIndigo,
-                        contentColor = Color.White
-                    ),
-                    contentPadding = PaddingValues(horizontal = 18.dp, vertical = 10.dp)
-                ) {
-                    Text(
-                        text = "View Details",
-                        fontWeight = FontWeight.Bold,
-                        fontSize = 13.sp
-                    )
+             
                 }
             }
         }
