@@ -492,6 +492,12 @@ private fun ModernEquipmentCard(
                 elevation = 4.dp,
                 shape = RoundedCornerShape(22.dp),
                 spotColor = Color.Black.copy(alpha = 0.05f)
+                  )
+            .clickable { onViewDetailsClick() },
+        shape = RoundedCornerShape(22.dp),
+        colors = CardDefaults.cardColors(containerColor = EqListColors.CardWhite),
+        elevation = CardDefaults.cardElevation(0.dp)
+    )
            {
         Column(modifier = Modifier.padding(15.dp)) {
             Row(verticalAlignment = Alignment.Top) {
@@ -604,7 +610,20 @@ private fun ModernEquipmentCard(
                         fontWeight = FontWeight.ExtraBold
                     )
                 }
-
+   Button(
+                    onClick = onViewDetailsClick,
+                    shape = RoundedCornerShape(14.dp),
+                    colors = ButtonDefaults.buttonColors(
+                        containerColor = EqListColors.PrimaryIndigo,
+                        contentColor = Color.White
+                    ),
+                    contentPadding = PaddingValues(horizontal = 18.dp, vertical = 10.dp)
+                ) {
+                    Text(
+                        text = "View Details",
+                        fontWeight = FontWeight.Bold,
+                        fontSize = 13.sp
+                    )
              
                 }
             }
