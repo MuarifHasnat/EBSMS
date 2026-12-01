@@ -237,16 +237,10 @@ fun LoginScreen(
             Spacer(modifier = Modifier.height(16.dp))
 
             // Login Button (Semantically correct structure for gradient buttons)
-             Button(
-                onClick = performLogin,
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .height(56.dp)
-                    .shadow(6.dp, RoundedCornerShape(16.dp)),
-                colors = ButtonDefaults.buttonColors(containerColor = Color.Transparent),
-                contentPadding = PaddingValues(),
-                shape = RoundedCornerShape(16.dp)
-            ) {
+            h
+            j'
+            jkbcv
+             {
                 Box(
                     modifier = Modifier
                         .fillMaxSize()
