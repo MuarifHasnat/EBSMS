@@ -492,12 +492,7 @@ private fun ModernEquipmentCard(
                 elevation = 4.dp,
                 shape = RoundedCornerShape(22.dp),
                 spotColor = Color.Black.copy(alpha = 0.05f)
-            )
-            .clickable { onViewDetailsClick() },
-        shape = RoundedCornerShape(22.dp),
-        colors = CardDefaults.cardColors(containerColor = EqListColors.CardWhite),
-        elevation = CardDefaults.cardElevation(0.dp)
-    ) {
+           {
         Column(modifier = Modifier.padding(15.dp)) {
             Row(verticalAlignment = Alignment.Top) {
                 Box(
