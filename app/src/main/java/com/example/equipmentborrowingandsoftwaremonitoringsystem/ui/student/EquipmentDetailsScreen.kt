@@ -53,7 +53,7 @@ private object EqDetailsColors {
 
 @Composable
 fun EquipmentDetailsScreen(
-    equipment: Equipment,
+    equipment: Equipmenthbvnbvbvvnn 7788755678
     onBorrowClick: (Equipment) -> Unit,
     onBackClick: () -> Unit
 ) {
