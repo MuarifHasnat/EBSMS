@@ -239,7 +239,7 @@ fun LoginScreen(
             // Login Button (Semantically correct structure for gradient buttons)
             h
             j'
-            jkbcv
+            
              {
                 Box(
                     modifier = Modifier
