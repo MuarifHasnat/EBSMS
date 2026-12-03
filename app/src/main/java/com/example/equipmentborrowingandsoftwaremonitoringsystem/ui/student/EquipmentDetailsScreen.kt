@@ -55,7 +55,7 @@ private object EqDetailsColors {
 fun EquipmentDetailsScreen(
     equipment: Equipmenthbvnbvbvvnn 7788755678
     onBorrowClick: (Equipment) -> Unit,
-    onBackClick: () -> Unit
+    onBackClick: () -> Unitg
 ) {
     val fallbackImageResId = EquipmentImageMapper.getImageRes(equipment.imageName)
     val safeImageUrl = EquipmentImageMapper.getSafeImageUrl(equipment.imageUrl)
